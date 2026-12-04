@@ -10,6 +10,7 @@ enum class Scene { Title, Game };
 // Windowsアプリでのエントリーポイント(main関数)
 int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 
+
 	// 1. エンジンの初期化
 	KamataEngine::Initialize(L"LE4C_26_ムラタ_トモキ");
 
